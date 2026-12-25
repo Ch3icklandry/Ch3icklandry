@@ -1,22 +1,22 @@
-<!-- HEADER -->
+<!-- HEADER BANNER ANIME -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:00f2fe,100:4facfe&height=170&section=header&text=Mwinyel%20Cheick%20Landry%20SOME&fontSize=34&fontColor=ffffff&fontAlignY=40&desc=L3%20Ingenierie%20Informatique%20-%20IA%2C%20Dev%20Full-Stack%20%26%20Reseaux&descAlignY=62&descSize=15" width="100%" alt="Mwinyel Cheick Landry SOME" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:00f2fe,100:4facfe&height=175&section=header&text=Mwinyel%20Cheick%20Landry%20SOME&fontSize=34&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=L3%20Ingenierie%20Informatique%20|%20IA,%20Dev%20Full-Stack%20%26%20Reseaux/Systemes&descAlignY=60&descSize=15" width="100%" alt="Mwinyel Cheick Landry SOME" />
 </div>
 
-<!-- EFFET MACHINE A ECRIRE -->
+<!-- EFFET MACHINE A ECRIRE (TYPING SVG) -->
 <div align="center">
   <a href="https://github.com/Ch3icklandry">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=1000&color=00F2FE&center=true&vCenter=true&width=650&lines=Ingenieur+de+travaux+en+systemes+d'information;Developpeur+Full-Stack+%26+Automatisation;Passionne+d'Intelligence+Artificielle+%26+NLP;Admin+Systeme+Debian+GNU%2FLinux+%26+Reseaux" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=1000&color=00F2FE&center=true&vCenter=true&width=680&lines=Ingenieur+de+travaux+en+systemes+d'information;Developpeur+Full-Stack+%26+Automatisation;Passionne+d'Intelligence+Artificielle+%26+NLP;Admin+Systeme%2FLinux+%26+Reseaux" alt="Typing SVG" />
   </a>
 </div>
 
-<!-- BADGES DE PROFIL -->
+<!-- BADGES DE PROFIL & LIENS -->
 <div align="center">
   <a href="https://github.com/Ch3icklandry">
-    <img src="https://img.shields.io/badge/Bobo--Dioulasso%2C%20BF-0d1117?style=for-the-badge&logo=googlemaps&logoColor=00f2fe" alt="Localisation" />
+    <img src="https://img.shields.io/badge/Bobo--Dioulasso,Ouagadougou%2C%20BF-0d1117?style=for-the-badge&logo=googlemaps&logoColor=00f2fe" alt="Localisation" />
   </a>
   <a href="https://kalanso.site">
-    <img src="https://img.shields.io/badge/Kalanso-kalanso.site-0d1117?style=for-the-badge&logo=vercel&logoColor=00f2fe" alt="Kalanso" />
+    <img src="https://img.shields.io/badge/Projet%20Actif-Kalanso-0d1117?style=for-the-badge&logo=vercel&logoColor=00f2fe" alt="Kalanso" />
   </a>
   <a href="https://www.linkedin.com">
     <img src="https://img.shields.io/badge/LinkedIn-Profil-0d1117?style=for-the-badge&logo=linkedin&logoColor=00f2fe" alt="LinkedIn" />
@@ -24,34 +24,32 @@
   <img src="https://komarev.com/ghpvc/?username=Ch3icklandry&label=VUES&color=00f2fe&style=for-the-badge" alt="Vues du profil" />
 </div>
 
+<br/>
+
 ---
 
-## A propos
+## ![About](https://img.shields.io/badge/-A%20PROPOS-0d1117?style=for-the-badge&logo=gnubash&logoColor=00f2fe)
 
-![Profil](https://img.shields.io/badge/PROFIL-ESI%20%7C%20UNB-0d1117?style=flat-square&logo=linux&logoColor=00f2fe)
+Etudiant en **3e annee (L3)** du cycle d'ingenieur de travaux en informatique a l'**Ecole Superieure d'Informatique (ESI)** de l'**Universite Nazi Boni (UNB)**, je combine **developpement logiciel**, **intelligence artificielle** et **administration systemes/reseaux** sous **Debian GNU/Linux**.
 
-Etudiant en **3e annee (L3)** du cycle d'ingenieur de travaux en informatique a l'**Ecole Superieure d'Informatique (ESI)** de l'**Universite Nazi Boni (UNB)**, je travaille sur le **developpement logiciel**, l'**intelligence artificielle** et l'**administration systemes/reseaux** sous **Debian GNU/Linux**.
-
-- **Projet phare :** **Kalanso** (`kalanso.site`), assistant campus **Deme**, traduction neuronale en langues locales (**Dioula** / **Moore** avec NLLB-200) et covoiturage etudiant.
-- **Roles & engagements :**
+- **Focus actuel :** Deploiement de **Kalanso** (`kalanso.site`), traduction neuronale en langues locales burkinabe (**Dioula** / **Moore** avec NLLB-200) et preparation de mon stage de fin de cycle (Semestre 6).
+- **Engagement communautaire :**
   - **Charge de la communication & Formateur Python** — *Club Genie Logiciel (CGL-UNB | ESI / ODC)*
   - **Secretaire General & Formateur IA** — *Code Camp / Projet Signignassigui*
   - **Chef de projet & Co-initiateur** — *Kolektus (V2 de Studexus)*
-- **Objectif :** Developper des solutions utiles orientees IA, automatisation et systemes, et effectuer mon stage de **Semestre 6**.
+- **Objectif :** Concevoir des solutions concretes, performantes et open-source orientees IA et impact local.
 
 ---
 
-## Stack Technique
-
-![Stack](https://img.shields.io/badge/STACK-FULL--STACK%20%7C%20IA%20%7C%20SYSADMIN-0d1117?style=flat-square&logo=python&logoColor=00f2fe)
+## ![Stack](https://img.shields.io/badge/-STACK%20TECHNIQUE-0d1117?style=for-the-badge&logo=probot&logoColor=00f2fe)
 
 <div align="center">
 
-### Langages, Web & Mobile
-<img src="https://skillicons.dev/icons?i=python,ts,js,c,java,php,bash,html,css,tailwind,react,nextjs,fastapi,flutter&perline=7&theme=dark" alt="Langages et Web" />
+### Langages & Web / Mobile
+<img src="https://skillicons.dev/icons?i=python,ts,js,c,java,php,bash,html,css,tailwind,react,nextjs,fastapi,flutter&perline=7&theme=dark" alt="Languages & Web" />
 
 ### Bases de donnees, Systemes & Reseaux
-<img src="https://skillicons.dev/icons?i=postgres,debian,linux,docker,git,github,vscode,androidstudio,pycharm&perline=9&theme=dark" alt="Systemes et Outils" />
+<img src="https://skillicons.dev/icons?i=postgres,debian,linux,docker,git,github,vscode,androidstudio,pycharm&perline=9&theme=dark" alt="Systems & Tools" />
 
 </div>
 
@@ -70,9 +68,7 @@ Etudiant en **3e annee (L3)** du cycle d'ingenieur de travaux en informatique a 
 
 ---
 
-## Projets Principaux
-
-![Projets](https://img.shields.io/badge/PROJETS-SELECTION-0d1117?style=flat-square&logo=github&logoColor=00f2fe)
+## ![Projets](https://img.shields.io/badge/-PROJETS%20PRINCIPAUX-0d1117?style=for-the-badge&logo=git&logoColor=00f2fe)
 
 <table>
   <tr>
@@ -131,20 +127,18 @@ Etudiant en **3e annee (L3)** du cycle d'ingenieur de travaux en informatique a 
 
 ---
 
-## Certifications
-
-![Certifications](https://img.shields.io/badge/CERTIFICATIONS-VERIFIEES-0d1117?style=flat-square&logo=linuxfoundation&logoColor=00f2fe)
+## ![Certifications](https://img.shields.io/badge/-CERTIFICATIONS-0d1117?style=for-the-badge&logo=freecodecamp&logoColor=00f2fe)
 
 <details open>
 <summary><strong>IA, Programmation & Developpement</strong></summary>
 <br/>
 
-- ![CS50AI](https://img.shields.io/badge/Harvard-CS50AI%20(AI%20with%20Python)-0d1117?style=flat-square&logo=python&logoColor=00f2fe)
-- ![CS50x](https://img.shields.io/badge/Harvard-CS50x%20(Computer%20Science)-0d1117?style=flat-square&logo=c&logoColor=00f2fe)
-- ![freeCodeCamp](https://img.shields.io/badge/freeCodeCamp-Responsive%20Web%20Developer-0d1117?style=flat-square&logo=freecodecamp&logoColor=00f2fe)
-- ![freeCodeCamp](https://img.shields.io/badge/freeCodeCamp-Python%20%26%20SQL%20Relational%20Databases-0d1117?style=flat-square&logo=postgresql&logoColor=00f2fe)
-- ![OpenEDG](https://img.shields.io/badge/OpenEDG-C%20Programming-0d1117?style=flat-square&logo=c&logoColor=00f2fe)
-- ![10000 Codeurs](https://img.shields.io/badge/10.000%20CODEURS-Passeport%20Numerique-0d1117?style=flat-square&logo=github&logoColor=00f2fe)
+- ![CS50AI](https://img.shields.io/badge/Harvard-CS50AI%20(AI%20with%20Python)-A51C30?style=flat-square&logo=harvard&logoColor=white)
+- ![CS50x](https://img.shields.io/badge/Harvard-CS50x%20(Computer%20Science)-A51C30?style=flat-square)
+- ![freeCodeCamp](https://img.shields.io/badge/freeCodeCamp-Responsive%20Web%20Developer-0A0A23?style=flat-square&logo=freecodecamp&logoColor=white)
+- ![freeCodeCamp](https://img.shields.io/badge/freeCodeCamp-Python%20%26%20SQL%20Relational%20Databases-0A0A23?style=flat-square&logo=freecodecamp&logoColor=white)
+- ![OpenEDG](https://img.shields.io/badge/OpenEDG-C%20Programming-00599C?style=flat-square&logo=c&logoColor=white)
+- ![10000 Codeurs](https://img.shields.io/badge/10.000%20CODEURS-Passeport%20Numerique-00f2fe?style=flat-square)
 
 </details>
 
@@ -152,18 +146,16 @@ Etudiant en **3e annee (L3)** du cycle d'ingenieur de travaux en informatique a 
 <summary><strong>Systemes, Reseaux & Cybersecurite</strong></summary>
 <br/>
 
-- ![Linux Foundation](https://img.shields.io/badge/Linux%20Foundation-Linux%20for%20Developers-0d1117?style=flat-square&logo=linux&logoColor=00f2fe)
-- ![Cisco](https://img.shields.io/badge/Cisco-Introduction%20to%20Cybersecurity-0d1117?style=flat-square&logo=cisco&logoColor=00f2fe)
-- ![Cisco](https://img.shields.io/badge/Cisco-ITN%20%26%20Network%20Device%20Config-0d1117?style=flat-square&logo=cisco&logoColor=00f2fe)
-- ![Cisco](https://img.shields.io/badge/Cisco-Introduction%20to%20IoT-0d1117?style=flat-square&logo=cisco&logoColor=00f2fe)
+- ![Linux Foundation](https://img.shields.io/badge/Linux%20Foundation-Linux%20for%20Developers-003366?style=flat-square&logo=linux&logoColor=white)
+- ![Cisco](https://img.shields.io/badge/Cisco-Introduction%20to%20Cybersecurity-1BA0D7?style=flat-square&logo=cisco&logoColor=white)
+- ![Cisco](https://img.shields.io/badge/Cisco-ITN%20%26%20Network%20Device%20Config-1BA0D7?style=flat-square&logo=cisco&logoColor=white)
+- ![Cisco](https://img.shields.io/badge/Cisco-Introduction%20to%20IoT-1BA0D7?style=flat-square&logo=cisco&logoColor=white)
 
 </details>
 
 ---
 
-## Statistiques GitHub
-
-![Stats](https://img.shields.io/badge/ACTIVITE-GITHUB-0d1117?style=flat-square&logo=github&logoColor=00f2fe)
+## ![Stats](https://img.shields.io/badge/-STATISTIQUES%20GITHUB-0d1117?style=for-the-badge&logo=github&logoColor=00f2fe)
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=Ch3icklandry&theme=tokyonight&hide_border=true&background=0d1117&stroke=00f2fe&ring=00f2fe&fire=4facfe&currStreakLabel=00f2fe" alt="GitHub Streak" />
@@ -171,13 +163,7 @@ Etudiant en **3e annee (L3)** du cycle d'ingenieur de travaux en informatique a 
 
 <br/>
 
+<!-- FOOTER BANNER -->
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Ch3icklandry&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f2fe&icon_color=00f2fe&text_color=c9d1d9" alt="GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ch3icklandry&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f2fe&text_color=c9d1d9" alt="Top Languages" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Ch3icklandry&bg_color=0d1117&color=c9d1d9&line=00f2fe&point=4facfe&area=true&hide_border=true" width="100%" alt="Activity Graph" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4facfe,50:00f2fe,100:0d1117&height=100&section=footer" width="100%" alt="Footer Banner" />
 </div>
